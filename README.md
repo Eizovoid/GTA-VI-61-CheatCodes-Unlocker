@@ -20,7 +20,7 @@ Unlock all **61 built-in controller cheats** on your own GTA VI story save for P
 
 ## Saving missions with cheats active
 
-After unlocking the codes, you can also enable **Mission AutoSaves with Cheats** in PS Patch System to keep story progress when you use a cheat YOU DON'T NEED TO RUN THE UNLOCK PROGRAM AGAIN TO USE AUTO SAVE MISSIONS. Justt Choose the standalone XML for your installed game version. [01.002.001 XML](https://github.com/Eizovoid/gta-vi-ps5-patches/blob/main/Mission%20AutoSaves%20with%20Cheats/PPSA38500.xml) · [01.002.002 XML](https://github.com/Eizovoid/gta-vi-ps5-patches/blob/main/01.002.002/Mission%20AutoSaves%20with%20Cheats/PPSA38500.xml) · [Downloads and setup](https://github.com/Eizovoid/gta-vi-ps5-patches#mission-autosaves-with-cheats)
+After unlocking the codes, you can also enable **Mission AutoSaves with Cheats** in PS Patch System to keep Mission progress when you use a cheat **YOU DON'T NEED TO RUN THE UNLOCK PROGRAM AGAIN TO USE AUTO SAVE MISSIONS**. Just Choose the standalone XML for your installed game version and Copy the file to /data/user/patches/xml_prospero/PPSA38500.xml on the PS5 and the AutoSave will Work. [01.002.001 XML](https://github.com/Eizovoid/gta-vi-ps5-patches/blob/main/Mission%20AutoSaves%20with%20Cheats/PPSA38500.xml) · [01.002.002 XML](https://github.com/Eizovoid/gta-vi-ps5-patches/blob/main/01.002.002/Mission%20AutoSaves%20with%20Cheats/PPSA38500.xml) · [Downloads and setup](https://github.com/Eizovoid/gta-vi-ps5-patches#mission-autosaves-with-cheats)
 
 ## Compatibility
 
