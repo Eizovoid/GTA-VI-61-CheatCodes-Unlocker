@@ -113,21 +113,38 @@ class Desktop:
 
     def work(self,action,payload):
         try:
-            if action=="stage-helper":
-                address=console.Console(None,payload["address"]).addr
-                message=helper_setup.send(address,lambda:helper_setup.local_helper(sys.executable,ASSETS))
-                self.state("ready",message)
-                return
-            if action=="connect":
+            if action in ("connect","stage-helper"):
+                notice = ""
+                if action == "stage-helper":
+                    address = console.Console(None,payload["address"]).addr
+                    try:
+                        notice = helper_setup.send(address, lambda version: helper_setup.local_helper(sys.executable,ASSETS,version))
+                    except Exception as exc:
+                        raise console.Problem(f"{exc} If needed, load your usual helper manually and choose Connect.") from exc
                 device=console.Console(self.local_engine(),payload["address"])
-                try:users=device.catalog()
-                except Exception as exc:
-                    raise console.Problem(f"Could not read saves from {device.addr}. Check the IP. For a new session, start elfldr and FTP on the PS5, then choose Send session helper. {exc}") from exc
+                deadline = time.monotonic() + (9 if action == "stage-helper" else 0)
+                while True:
+                    try:
+                        users=device.catalog()
+                        break
+                    except Exception as exc:
+                        reason=str(exc)
+                        warming=any(k in reason.lower() for k in ("helper_not_ava1","connection refused","connection reset","connection lost","timed out"))
+                        if warming and time.monotonic() < deadline:
+                            time.sleep(.75)
+                            continue
+                        if "helper_not_ava1" in reason.lower():
+                            if action == "connect":
+                                raise console.Problem("The PS5 loader is available but the save helper did not answer. Choose Send session helper to start it.") from exc
+                            raise console.Problem("The save service did not answer after Send. Check the helper notification on the PS5, then use Connect or load your normal helper manually.") from exc
+                        if action == "stage-helper":
+                            raise console.Problem(f"The helper did not provide a usable save connection. {reason} If needed, load the helper manually and choose Connect.") from exc
+                        raise console.Problem(f"Could not read saves from {device.addr}. If the helper has stopped, choose Send session helper. {reason}") from exc
                 with self.lock:
                     self.console=device;self.profiles=users;self.revision=secrets.token_hex(10)
                     # Return the IDs and human-readable PS5 metadata only.
                     public=[dict(id=u["id"],name=u["name"],slots=[{k:s[k] for k in ("id","name","mtime")} for s in u["slots"]]) for u in users]
-                    self.state("connected","Choose a profile and a story slot.",profiles=public,revision=self.revision)
+                    self.state("connected",(notice+" " if notice else "")+"Connected. Choose a profile and a story slot.",profiles=public,revision=self.revision)
             else:
                 self.state("busy","Preparing the verified save-format helper on this computer…")
                 codec=get_codec()
