@@ -28,6 +28,10 @@ python ~/storage/downloads/GTA_VI_Early_Cheats.py
 
 Allow storage access and accept the one-time library setup when prompted. The phone handles the connection itself.
 
+## Saving missions with cheats active
+
+After unlocking the codes, you can also enable **Mission AutoSaves with Cheats** in PS Patch System to keep story progress when you use a cheat. Choose the standalone XML for your installed game version. [01.002.001 XML](https://github.com/Eizovoid/gta-vi-ps5-patches/blob/main/Mission%20AutoSaves%20with%20Cheats/PPSA38500.xml) · [01.002.002 XML](https://github.com/Eizovoid/gta-vi-ps5-patches/blob/main/01.002.002/Mission%20AutoSaves%20with%20Cheats/PPSA38500.xml) · [Downloads and setup](https://github.com/Eizovoid/gta-vi-ps5-patches#mission-autosaves-with-cheats)
+
 ## Compatibility
 
 Tested on **PPSA38500 · game 01.002.001 · PS5 firmware 13.60**. First use may download verified components on your computer or phone. The session helper stops at a full reboot. The save keeps its mission progress, though the unlock can also expose some post-story menus.
