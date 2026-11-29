@@ -178,5 +178,22 @@ class RebootSetup(unittest.TestCase):
         with patch.object(helper,"helper_listening",return_value=True),patch.object(helper,"FTP",side_effect=AssertionError):
             self.assertIn("Reused",helper.send("192.0.2.1",lambda _: self.fail("unexpected load")))
 
+class PackagedHelper(unittest.TestCase):
+    def test_rebranded_file_is_used_offline_in_both_desktop_layouts(self):
+        data = b"verified test helper"
+        release = (len(data), hashlib.sha256(data).hexdigest(), "")
+        with tempfile.TemporaryDirectory() as tmp, patch.dict(helper.STOCK_HELPERS, {helper.DEFAULT_VERSION: release}):
+            root = Path(tmp)
+            folder = root / "PS5 Helper"
+            folder.mkdir()
+            (folder / "GTA-VI-Early-Cheats-Session-Helper-12.6.31.elf").write_bytes(data)
+            for executable, assets in (
+                (root / "runtime/pythonw.exe", root / "runtime"),
+                (root / "Game.app/Contents/MacOS/Game", root / "Game.app/Contents/Resources"),
+            ):
+                with self.subTest(executable=executable), patch("urllib.request.urlopen", side_effect=AssertionError):
+                    self.assertEqual(helper.local_helper(executable, assets), data)
+
+
 if __name__=="__main__":
     unittest.main()

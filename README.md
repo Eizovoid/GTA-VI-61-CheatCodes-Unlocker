@@ -12,7 +12,7 @@ Unlock all **61 built-in controller cheats** on a GTA VI story save for PS5. Cho
 | Apple silicon Mac | [Desktop app for macOS](https://github.com/Eizovoid/GTA-VI-Early-Cheats/releases/download/v1.0.1/GTA-VI-Early-Cheats-1.0.1-Mac-Apple-Silicon.zip) |
 | Python 3.9+ on Windows, macOS, Linux or Android (Termux) | [Single Python file](https://github.com/Eizovoid/GTA-VI-Early-Cheats/releases/download/v1.0.1/GTA_VI_Early_Cheats.py) |
 
-Extract the entire desktop ZIP so the **PS5 Helper** folder stays beside the app. The interface opens in a browser on the same device. [Release notes](https://github.com/Eizovoid/GTA-VI-Early-Cheats/releases/tag/v1.0.1) · [SHA-256 checksums](https://github.com/Eizovoid/GTA-VI-Early-Cheats/releases/download/v1.0.1/SHA256SUMS.txt)
+Extract the entire desktop ZIP so the **PS5 Helper** folder stays beside the app. Both ZIPs contain `PS5 Helper/GTA-VI-Early-Cheats-Session-Helper-12.6.31.elf`, identical to the [standalone helper](https://github.com/Eizovoid/GTA-VI-Early-Cheats/releases/download/v1.0.1/GTA-VI-Early-Cheats-Session-Helper-12.6.31.elf). Use **Send session helper** for the app’s first-time no-tile setup. The interface opens in a browser on the same device. [Release notes](https://github.com/Eizovoid/GTA-VI-Early-Cheats/releases/tag/v1.0.1) · [SHA-256 checksums](https://github.com/Eizovoid/GTA-VI-Early-Cheats/releases/download/v1.0.1/SHA256SUMS.txt)
 
 ### Run the Python edition
 

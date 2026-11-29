@@ -35,18 +35,21 @@ def local_helper(executable, assets, version=DEFAULT_VERSION):
     from urllib.request import urlopen
     binary = Path(executable).resolve()
     name = "ps5upload-" + version + ".elf"
+    packaged_name = "GTA-VI-Early-Cheats-Session-Helper-" + version + ".elf"
     size, digest, _ = STOCK_HELPERS[version]
-    candidates = [assets.parent / "PS5 Helper" / name]
+    folders = [assets.parent / "PS5 Helper"]
     for parent in binary.parents:
         if parent.suffix == ".app":
-            candidates.insert(0, parent.parent / "PS5 Helper" / name)
+            folders.insert(0, parent.parent / "PS5 Helper")
             break
-    for path in candidates:
-        if path.is_file():
-            data = path.read_bytes()
-            if len(data) != size or sha256(data).hexdigest() != digest:
-                raise ValueError("The console helper failed its release fingerprint check.")
-            return data
+    for folder in folders:
+        for filename in (packaged_name, name):
+            path = folder / filename
+            if path.is_file():
+                data = path.read_bytes()
+                if len(data) != size or sha256(data).hexdigest() != digest:
+                    raise ValueError("The console helper failed its release fingerprint check.")
+                return data
     if sys.platform == "darwin":
         cache = Path.home()/"Library"/"Caches"
     elif os.name == "nt":
