@@ -18,23 +18,9 @@ Unlock all **61 built-in controller cheats** on your own GTA VI story save for P
 4. Enter your **PS5’s IP address**. If the helper is running, click **Connect**. Otherwise, click **Send session helper** to start it and connect automatically. When the profiles appear, choose yours, select the spare slot by mission name and timestamp, and click **Back up and unlock this slot**.
 5. After verification, launch GTA VI and load that slot. Find a code under **Progress → Cheats**. Back in gameplay, open the in-game phone, hold **L1 + R1**, and enter the displayed D-pad sequence.
 
-### Run the Python edition
-
-On Windows, run `py GTA_VI_Early_Cheats.py`. On macOS or Linux, run `python3 GTA_VI_Early_Cheats.py` from the download folder. Use Python 3.9 or newer.
-
-On **64-bit Android**, save the Python file in **Downloads** and run this in Termux:
-
-```sh
-pkg install python
-termux-setup-storage
-python ~/storage/downloads/GTA_VI_Early_Cheats.py
-```
-
-Allow storage access and accept the one-time library setup when prompted. The phone handles the connection itself.
-
 ## Saving missions with cheats active
 
-After unlocking the codes, you can also enable **Mission AutoSaves with Cheats** in PS Patch System to keep story progress when you use a cheat. Choose the standalone XML for your installed game version. [01.002.001 XML](https://github.com/Eizovoid/gta-vi-ps5-patches/blob/main/Mission%20AutoSaves%20with%20Cheats/PPSA38500.xml) · [01.002.002 XML](https://github.com/Eizovoid/gta-vi-ps5-patches/blob/main/01.002.002/Mission%20AutoSaves%20with%20Cheats/PPSA38500.xml) · [Downloads and setup](https://github.com/Eizovoid/gta-vi-ps5-patches#mission-autosaves-with-cheats)
+After unlocking the codes, you can also enable **Mission AutoSaves with Cheats** in PS Patch System to keep story progress when you use a cheat YOU DON'T NEED TO RUN THE UNLOCK PROGRAM AGAIN TO USE AUTO SAVE MISSIONS. Justt Choose the standalone XML for your installed game version. [01.002.001 XML](https://github.com/Eizovoid/gta-vi-ps5-patches/blob/main/Mission%20AutoSaves%20with%20Cheats/PPSA38500.xml) · [01.002.002 XML](https://github.com/Eizovoid/gta-vi-ps5-patches/blob/main/01.002.002/Mission%20AutoSaves%20with%20Cheats/PPSA38500.xml) · [Downloads and setup](https://github.com/Eizovoid/gta-vi-ps5-patches#mission-autosaves-with-cheats)
 
 ## Compatibility
 
@@ -133,6 +119,22 @@ Each code spawns the named vehicle. The four water spawns appear at a nearby bod
 | Faded Glory | Gives the scene the look of a color CRT television. | `↓ ↓ ↑ → → ↑ ← ← ← →` |
 | Pixel Art | Pixelates the image. | `↓ ↓ ↑ → → ↑ ← ← ← ↓` |
 | Hellscape | Adds a red-orange tint and shimmering heat haze. | `↓ ↓ ↑ → → ↑ ← ← ← ←` |
+
+
+### Run the Python edition
+
+On Windows, run `py GTA_VI_Early_Cheats.py`. On macOS or Linux, run `python3 GTA_VI_Early_Cheats.py` from the download folder. Use Python 3.9 or newer.
+
+On **64-bit Android**, save the Python file in **Downloads** and run this in Termux:
+
+```sh
+pkg install python
+termux-setup-storage
+python ~/storage/downloads/GTA_VI_Early_Cheats.py
+```
+
+Allow storage access and accept the one-time library setup when prompted. The phone handles the connection itself.
+
 
 ## Credits
 
