@@ -2,6 +2,8 @@
 
 Unlock all **61 built-in controller cheats** on your own GTA VI story save for PS5. The app backs up the slot you choose before applying the unlock.
 
+**Run the unlocker once per story save.** All 61 cheat codes stay unlocked in that save. The next time you play, even after a PS5 reboot, just launch GTA VI and load that save. You can leave the unlocker closed.
+
 ## Download
 
 [Windows x64](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/releases/download/v1.0.1/GTA-VI-Early-Cheats-1.0.1-Windows-x64.zip) · [Mac with Apple silicon](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/releases/download/v1.0.1/GTA-VI-Early-Cheats-1.0.1-Mac-Apple-Silicon.zip) · [Python for Windows, macOS, Linux or Android (Termux)](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/releases/download/v1.0.1/GTA_VI_Early_Cheats.py)
