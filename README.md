@@ -9,9 +9,9 @@ Unlock all **61 built-in controller cheats** on your own GTA VI story save for P
 ## How to use
 
 1. In GTA VI, make a **spare manual save**, then close the game.
-2. Start **elfldr** (port 9021) and **FTP** (port 2121) on your homebrew PS5. Connect your computer or phone to the same local network.
+2. Make sure **elfldr** and **FTP** are running on your PS5.
 3. Extract the entire desktop ZIP and open **GTA VI Early Cheats**, or run the Python file using the instructions below. The app opens in your browser.
-4. Enter your **PS5’s IP address** and click **Send session helper**. When the profiles appear, choose yours, select the spare slot by mission name and timestamp, and click **Back up and unlock this slot**.
+4. Enter your **PS5’s IP address**. If the helper is running, click **Connect**. Otherwise, click **Send session helper** to start it and connect automatically. When the profiles appear, choose yours, select the spare slot by mission name and timestamp, and click **Back up and unlock this slot**.
 5. After verification, launch GTA VI and load that slot. Find a code under **Progress → Cheats**. Back in gameplay, open the in-game phone, hold **L1 + R1**, and enter the displayed D-pad sequence.
 
 ### Run the Python edition
