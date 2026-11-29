@@ -4,6 +4,8 @@ Unlock all **61 built-in controller cheats** on your own GTA VI story save for P
 
 **Run the unlocker once per story save.** All 61 cheat codes stay unlocked in that save. The next time you play, even after a PS5 reboot, just launch GTA VI and load that save. You can leave the unlocker closed.
 
+[View all 61 cheats and PS5 button combinations](#ps5-cheat-codes)
+
 ## Download
 
 [Windows x64](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/releases/download/v1.0.1/GTA-VI-Early-Cheats-1.0.1-Windows-x64.zip) · [Mac with Apple silicon](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/releases/download/v1.0.1/GTA-VI-Early-Cheats-1.0.1-Mac-Apple-Silicon.zip) · [Python for Windows, macOS, Linux or Android (Termux)](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/releases/download/v1.0.1/GTA_VI_Early_Cheats.py)
@@ -37,6 +39,100 @@ After unlocking the codes, you can also enable **Mission AutoSaves with Cheats**
 ## Compatibility
 
 Tested on **PPSA38500 · game 01.002.001 · PS5 firmware 13.60**. First use may download verified components on your computer or phone. The session helper stops at a full reboot. The save keeps its mission progress, though the unlock can also expose some post-story menus.
+
+## PS5 cheat codes
+
+In gameplay, press **D-pad Up** to open the phone. Hold **L1 + R1** together while entering the D-pad sequence from left to right. Each arrow is one press, including repeated arrows.
+
+[Player](#player) · [Combat](#combat) · [Spawn Vehicle](#spawn-vehicle) · [Environment](#environment) · [Screen Filters](#screen-filters)
+
+### Player
+
+| Cheat | Effect | D-pad sequence |
+| --- | --- | --- |
+| $250,000 | Adds $250,000 to your cash. | `↑ → ↓ ← ↑ ← ↓ →` |
+| Drunk | Makes both your character and your partner drunk. | `↑ ← → ↑ ↑ ← → ↑ ← →` |
+| Raise Heat Level | Increases heat across the map. | `← ↓ → ↓ ↑ ↓ ↑` |
+| Raise Wanted Level | Increases your wanted level across the map. | `← ↓ → ↓ ↑ → ↑` |
+| Unlimited Focus | Keeps your focus meter from running out. | `↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ →` |
+| No Fall Damage | Prevents damage from falls. | `↓ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↓` |
+| Parachute | Gives you a parachute. | `→ ↑ ← ↑ → ↑ ← ↑ →` |
+| Body Armor | Gives you body armor. | `↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓` |
+| Repair Vehicle | Restores your current vehicle to full condition. | `→ ↓ ↓ → ↓ → → ↓` |
+| Unlimited Nitrous | Gives vehicles unlimited nitrous and fuel. | `→ ↓ ↓ → ↓ → → ←` |
+
+### Combat
+
+| Cheat | Effect | D-pad sequence |
+| --- | --- | --- |
+| Max Ammo | Refills all ammunition to capacity. | `↓ ↑ → ↓ ← ← ↑ ↑ ↓ ←` |
+| Infinite Ammo | Gives you an unlimited supply of ammunition. | `↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓` |
+| No Reload | Gives you unlimited ammunition and removes the need to reload. | `↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↑` |
+| All Explosive Weapons | Adds every explosive weapon to your loadout and fills its ammo. | `→ ↑ ← ↑ → ↑ ← ↑ ←` |
+| Incendiary Ammo | Makes all ammunition incendiary. | `↓ ↑ → ↓ ← ↓ ↑ → ↓ ↓` |
+| Exploding Bottles | Makes bottles explode when they take damage. | `↓ ↑ ← ← → ↓ ↓ ↑ ←` |
+| Explosive Shotgun | Gives you a Mason & Keen Shortstraw loaded with explosive shells. | `↓ ↑ → ↓ ← ↓ ↑ → ↓ ←` |
+| Hauners H-AT | Adds the Hauners H-AT launcher to your loadout. | `→ ↑ ← ↑ → ↑ ← ↑ ↑` |
+| Attack Force | Sends targets flying when you shoot or hit them in melee. | `↓ ↑ ← ← → ↓ ↓ ↑ ↓` |
+| Exploding Balls | Makes sports balls explode on impact. | `↓ ↑ ← ← → ↓ ↓ ↑ →` |
+| Vehicle Force | Sends targets flying when a vehicle hits them. | `↓ ↑ ← ← → ↓ ← ↑ ↓` |
+
+### Spawn Vehicle
+
+Each code spawns the named vehicle. The four water spawns appear at a nearby body of water.
+
+| Vehicle | Spawn location | D-pad sequence |
+| --- | --- | --- |
+| Interstate Ambulance | Your current location | `← ↑ → ↓ ← → → →` |
+| Airboat 09 | Nearby water | `← ↑ → ↓ ← ↓ ↑ →` |
+| Bravado Banshee | Your current location | `← ↑ → ↓ ← → ↑ ←` |
+| Tuff BMX | Your current location | `← ↑ → ↓ ← ← ↑ →` |
+| Maibatsu Boomazoom | Your current location | `← ↑ → ↓ ← ← ↑ ←` |
+| Nagasaki Carbon RS | Your current location | `← ↑ → ↓ ← ← ↑ ↑` |
+| '65 Vapid Dominator | Your current location | `← ↑ → ↓ ← → ← →` |
+| Progen Emerus | Your current location | `← ↑ → ↓ ← → ↑ →` |
+| Inflatable Flamingo | Nearby water | `← ↑ → ↓ ← ↓ ↑ ↓` |
+| MTL Pumper | Your current location | `← ↑ → ↓ ← → → ↑` |
+| Vapid Stanier G2 Taxi | Your current location | `← ↑ → ↓ ← → → ←` |
+| Hauners P-996 LAZER | Your current location | `← ↑ → ↓ ← ↑ ↑ ↓` |
+| HVY Bulldozer | Your current location | `← ↑ → ↓ ← → → ↓` |
+| Lapwing Mallard | Your current location | `← ↑ → ↓ ← ↑ ↑ ↑` |
+| Brimstone Golfer | Your current location | `← ↑ → ↓ ← → ↑ ↓` |
+| Hauners Rhino Tank | Your current location | `← ↑ → ↓ ← → ← ↑` |
+| Maibatsu Sanchez | Your current location | `← ↑ → ↓ ← ← → ↑` |
+| Nagasaki Sea Sparrow | Nearby water | `← ↑ → ↓ ← ↑ ↑ →` |
+| Speeder 700 GT | Nearby water | `← ↑ → ↓ ← ↓ ↑ ↑` |
+| Truffade Thrax | Your current location | `← ↑ → ↓ ← → ↑ ↑` |
+| Western Zombie Bobber | Your current location | `← ↑ → ↓ ← ← ↑ ↓` |
+
+### Environment
+
+| Cheat | Effect | D-pad sequence |
+| --- | --- | --- |
+| Move Time Forward | Advances the in-game clock. | `↓ → ↑ ↓ → ↑ ↑` |
+| Pause Time of Day | Freezes the time of day. | `↓ → ↑ ↓ → ↑ ←` |
+| Cycle Weather | Cycles through weather conditions. | `↓ → ↑ ↓ → ↑ →` |
+
+### Screen Filters
+
+| Cheat | Effect | D-pad sequence |
+| --- | --- | --- |
+| Golden Hour | Adds a golden tint and a widescreen frame. | `↓ ↓ ↑ → → ↑ ← ← ↑ ↑` |
+| Powdered Sugar | Makes the world white with sparkling highlights. | `↓ ↓ ↑ → → ↑ ← ← ↑ →` |
+| Pinhole | Gives the image a pinhole-camera look. | `↓ ↓ ↑ → → ↑ ← ← ↑ ↓` |
+| Neon Jungle | Adds neon highlights to the scene. | `↓ ↓ ↑ → → ↑ ← ← ↑ ←` |
+| Yesteryear | Gives the image the look of a black-and-white CRT television. | `↓ ↓ ↑ → → ↑ ← ← → ↑` |
+| Cataclysm | Covers the scene in thick, murky smoke. | `↓ ↓ ↑ → → ↑ ← ← → →` |
+| Videotape | Makes the scene look like a videotape recording. | `↓ ↓ ↑ → → ↑ ← ← → ↓` |
+| Dark Mirror | Turns the view upside down and makes the world black. | `↓ ↓ ↑ → → ↑ ← ← → ←` |
+| Migraine | Blurs and distorts the image. | `↓ ↓ ↑ → → ↑ ← ← ↓ ↑` |
+| Dollhouse | Adds vivid colors and narrows the frame. | `↓ ↓ ↑ → → ↑ ← ← ↓ →` |
+| Bubblegum | Colors the scene purple and yellow with sparkling highlights. | `↓ ↓ ↑ → → ↑ ← ← ↓ ↓` |
+| Fast Forward | Adds motion blur and speeds up the movement of clouds. | `↓ ↓ ↑ → → ↑ ← ← ↓ ←` |
+| Fisheye | Distorts the view like a fisheye lens. | `↓ ↓ ↑ → → ↑ ← ← ← ↑` |
+| Faded Glory | Gives the scene the look of a color CRT television. | `↓ ↓ ↑ → → ↑ ← ← ← →` |
+| Pixel Art | Pixelates the image. | `↓ ↓ ↑ → → ↑ ← ← ← ↓` |
+| Hellscape | Adds a red-orange tint and shimmering heat haze. | `↓ ↓ ↑ → → ↑ ← ← ← ←` |
 
 ## Credits
 
