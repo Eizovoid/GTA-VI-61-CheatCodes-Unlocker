@@ -1,10 +1,10 @@
-# GTA VI 61 CheatsCodes Unlocker
+# GTA VI 61 CheatCodes Unlocker
 
 Unlock all **61 built-in controller cheats** on your own GTA VI story save for PS5. The app backs up the slot you choose before applying the unlock.
 
 ## Download
 
-[Windows x64](https://github.com/Eizovoid/GTA-VI-61-CheatsCodes-Unlocker/releases/download/v1.0.1/GTA-VI-Early-Cheats-1.0.1-Windows-x64.zip) · [Mac with Apple silicon](https://github.com/Eizovoid/GTA-VI-61-CheatsCodes-Unlocker/releases/download/v1.0.1/GTA-VI-Early-Cheats-1.0.1-Mac-Apple-Silicon.zip) · [Python for Windows, macOS, Linux or Android (Termux)](https://github.com/Eizovoid/GTA-VI-61-CheatsCodes-Unlocker/releases/download/v1.0.1/GTA_VI_Early_Cheats.py)
+[Windows x64](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/releases/download/v1.0.1/GTA-VI-Early-Cheats-1.0.1-Windows-x64.zip) · [Mac with Apple silicon](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/releases/download/v1.0.1/GTA-VI-Early-Cheats-1.0.1-Mac-Apple-Silicon.zip) · [Python for Windows, macOS, Linux or Android (Termux)](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/releases/download/v1.0.1/GTA_VI_Early_Cheats.py)
 
 ## How to use
 
