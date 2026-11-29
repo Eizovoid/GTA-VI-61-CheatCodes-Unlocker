@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GTA VI Early Cheats</title>
+<style>
+:root{color-scheme:dark;font:17px/1.5 Inter,Arial,sans-serif;background:#14161a;color:#f5f3ed}*{box-sizing:border-box}main{width:min(100% - 2rem,55rem);margin:7vh auto}h1{margin:0;font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.03;letter-spacing:-.055em}h2{font-size:1.4rem;letter-spacing:-.02em}h3{margin:.25rem 0;font-size:1rem}section{padding:1rem 0;border-top:1px solid #44494f}label{display:block;font-weight:650;margin:.65rem 0}button,input,select{min-height:2.8rem;border:1px solid #555f66;border-radius:8px;font:inherit}button{font-weight:650;padding:.5rem 1.1rem;cursor:pointer;background:#bae9bb;color:#14241b;border-color:transparent}input,select{background:#23272c;color:#fff;padding:.5rem .8rem}select{width:100%}button:disabled{opacity:.48;cursor:default}:focus-visible{outline:3px solid #f8e8b5;outline-offset:3px}.row{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}#ip{width:15rem;max-width:100%}#selection{border-left:3px solid #bae9bb;padding:.1rem 1rem;margin:1.1rem 0}small,.muted{color:#bdc6c8}#status{white-space:pre-wrap}#backup{overflow-wrap:anywhere}.quiet{background:#292e33;color:#eee}fieldset{margin:0;border:0;padding:0}footer{margin-top:1rem}[hidden]{display:none!important}
+</style>
+<main><h1>GTA VI Early Cheats</h1><p>Unlock all 61 controller cheats on a single story save.</p><p class="muted">PS5 · PPSA38500 · 01.002.001</p>
+<section><p>Choose <strong>Connect</strong> if PS5Upload is already running. For a fresh console, choose <strong>Send session helper</strong> to load the helper through elfldr on port 9021. A full reboot ends the session. You can send it again after starting elfldr.</p>
+<form id="connection"><label for="ip">PS5 IP address</label><div class="row"><input id="ip" placeholder="192.168.1.100" required autocomplete="off" spellcheck="false"><button id="connect">Connect</button><button type="button" class="quiet" id="send">Send session helper</button></div></form>
+<details><summary>First-time setup</summary><p>Start elfldr on the PS5. The desktop app uses FTP on port 2121 to check the Minion preference before each send. On a fresh setup it creates <code>/data/ps5upload/webui.json</code> with Minion disabled. That small preference and any helper logs may remain after reboot. The ELF is sent from your computer directly to port 9021. If you already have PS5Upload, use your own helper and choose Connect.</p></details></section>
+<section id="library" hidden><fieldset id="pickers"><label for="user">PS5 profile</label><select id="user"></select><label for="slot">GTA VI story slot</label><select id="slot"></select></fieldset>
+<div id="selection" hidden><h3>Selected save</h3><strong id="summary"></strong><div id="meta" class="muted"></div></div>
+<p id="hint" class="muted"></p><div id="confirm" hidden><p>The app will back up this slot before editing. The unlock sets a story-completion flag that can also expose some post-story menus.</p><button id="apply">Back up and unlock this slot</button></div></section>
+<section aria-live="polite"><strong id="status">Enter the local address of the PS5 running the PS5Upload helper.</strong><p id="backup"></p></section>
+<details><summary>Connection and backups</summary><p>Use the same local network and close GTA before applying. The desktop engine and the PS5 console helper are both in this download. First-time setup can download the verified ASAV format helper on this computer. The PS5 can stay offline.</p><p>The backup folder contains the original save image, the original inner story file and the profile and slot details. Each run gets a separate backup folder.</p></details>
+<footer><button class="quiet" id="quit">Quit app</button></footer></main>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+let token=location.hash.slice(1)||sessionStorage.getItem("earlyCheatsToken")||"";
+if(location.hash){sessionStorage.setItem("earlyCheatsToken",token);history.replaceState(null,"",location.pathname);}
+let profiles=[],revision="",running=false;
+try{el("ip").value=localStorage.getItem("gtaPS5Address")||"";}catch{}
+function option(text,val=""){return new Option(text,val);}
+function stamp(s){if(!s)return "";const d=new Date(s);return Number.isNaN(d.valueOf())?s:d.toLocaleString();}
+function pick(){const u=profiles.find(p=>p.id===el("user").value);return [u,u&&u.slots.find(s=>s.id===el("slot").value)];}
+function refreshSlot(){const [u,s]=pick();el("selection").hidden=el("confirm").hidden=!s;
+ if(s){el("summary").textContent=u.name+" → "+s.name;el("meta").textContent=[s.id,stamp(s.mtime)].filter(Boolean).join(" · ");}
+ el("hint").textContent=u&&!u.slots.length?"This profile has no GTA VI story saves.":"";}
+function refreshUser(){const [u]=pick();const sel=el("slot");sel.replaceChildren(option("Choose a story slot"));
+ if(u)for(const s of u.slots)sel.add(option(s.name+" · "+s.id+(s.mtime?" · "+stamp(s.mtime):""),s.id));
+ sel.disabled=!u||!u.slots.length;refreshSlot();}
+el("user").onchange=refreshUser;el("slot").onchange=refreshSlot;
+function busy(v){running=v;for(const id of ["connect","send","ip","pickers","apply","quit"])el(id).disabled=v;}
+async function api(path,body){const opts={headers:{Authorization:"Bearer "+token}};
+ if(body!==undefined){opts.method="POST";opts.headers["Content-Type"]="application/json";opts.body=JSON.stringify(body);}
+ const r=await fetch("/"+path,opts);if(!r.ok){let msg="Could not reach the desktop app.";try{msg=(await r.json()).error||msg;}catch{}throw Error(msg);}return r.json();}
+function render(s){el("status").textContent=s.message;busy(s.stage==="busy");
+ if(s.stage==="connected"&&revision!==s.revision){profiles=s.profiles;revision=s.revision;const sel=el("user");sel.replaceChildren(option("Choose a PS5 profile"));
+ for(const u of profiles)sel.add(option(u.name+" · "+u.slots.length+" story slot"+(u.slots.length===1?"":"s"),u.id));refreshUser();el("library").hidden=false;}
+ if(s.stage==="done"){const r=s.result;el("status").textContent=s.message+" "+r.profile+" → "+r.mission+" ("+r.slot+").";el("backup").textContent="Original backup · "+r.backup;el("confirm").hidden=true;}
+}
+async function run(path,body){if(running)return;busy(true);el("backup").textContent="";
+ try{await api(path,body);let state;do{state=await api("state");render(state);if(state.stage==="busy")await new Promise(resolve=>setTimeout(resolve,450));}while(state.stage==="busy");}
+ catch(e){busy(false);el("status").textContent=e.message;}}
+el("connection").onsubmit=e=>{e.preventDefault();if(running)return;const addr=el("ip").value.trim();el("library").hidden=true;revision="";
+ try{localStorage.setItem("gtaPS5Address",addr);}catch{}run("connect",{address:addr});};
+el("send").onclick=()=>{if(running||!el("connection").reportValidity())return;el("library").hidden=true;revision="";run("stage-helper",{address:el("ip").value.trim()});};
+el("apply").onclick=()=>{const [u,s]=pick();if(u&&s)run("unlock",{revision,user:u.id,slot:s.id});};
+el("quit").onclick=async()=>{if(running)return;try{await api("quit",{});document.querySelector("main").replaceChildren("GTA VI Early Cheats is closed. You can close this tab.");}catch(e){el("status").textContent=e.message;}};
+setInterval(()=>{if(!running)api("state").catch(()=>{});},45000);
+(async()=>{try{let s;do{s=await api("state");render(s);if(s.stage==="busy")await new Promise(r=>setTimeout(r,450));}while(s.stage==="busy");}catch(e){el("status").textContent=e.message;}})();
+</script></html>
