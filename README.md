@@ -26,10 +26,6 @@ After unlocking the codes, you can also enable **Mission AutoSaves with Cheats**
 
 Just Choose the standalone or with All patches XML for your installed game version and Copy the file to /data/user/patches/xml_prospero/PPSA38500.xml on the PS5 and the AutoSave will Work. [01.002.001 XML](https://github.com/Eizovoid/gta-vi-ps5-patches/blob/main/Mission%20AutoSaves%20with%20Cheats/PPSA38500.xml) · [01.002.002 XML](https://github.com/Eizovoid/gta-vi-ps5-patches/blob/main/01.002.002/Mission%20AutoSaves%20with%20Cheats/PPSA38500.xml) · [Downloads and setup](https://github.com/Eizovoid/gta-vi-ps5-patches#mission-autosaves-with-cheats)
 
-## Compatibility
-
-Tested on **PPSA38500 · game 01.002.001 · PS5 firmware 13.60**. First use may download verified components on your computer or phone. The session helper stops at a full reboot. The save keeps its mission progress, though the unlock can also expose some post-story menus.
-
 ## PS5 cheat codes
 
 In gameplay, press **D-pad Up** to open the phone. Hold **L1 + R1** together while entering the D-pad sequence from left to right. Each arrow is one press, including repeated arrows.
@@ -139,6 +135,9 @@ python ~/storage/downloads/GTA_VI_Early_Cheats.py
 
 Allow storage access and accept the one-time library setup when prompted. The phone handles the connection itself.
 
+## Compatibility
+
+Tested on **PPSA38500 · game 01.002.001 and 01.002.002 · PS5 firmware 13.60**. First use may download verified components on your computer or phone. The session helper stops at a full reboot. The save keeps its mission progress, though the unlock can also expose some post-story menus.
 
 ## Credits
 
