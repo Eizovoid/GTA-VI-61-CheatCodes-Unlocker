@@ -4,7 +4,7 @@ Unlock all **61 built-in controller cheats** on your own GTA VI story save for P
 
 **Run the unlocker once per story save.** All 61 cheat codes stay unlocked in that save. The next time you play, even after a PS5 reboot, just launch GTA VI and load that save. You can leave the unlocker closed.
 
-[View all 61 cheats and PS5 button combinations](#ps5-cheat-codes)
+**[Download the illustrated PS5 cheat sheet (PDF)](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/releases/download/v1.0.1/GTA-VI-61-Cheat-Codes.pdf)** · [View all 61 cheats and PS5 button combinations](#ps5-cheat-codes)
 
 ## Download
 
