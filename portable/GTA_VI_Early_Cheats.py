@@ -45,7 +45,7 @@ import webbrowser
 
 APP = "GTA VI Early Cheats"
 HERE = Path(__file__).resolve().parent
-MAP_SHA = "6ec511ca397df9deabe21bf8a43e3b63fca061601310d8fb01e213b9051fbeee"
+MAP_SHA = "0c4cc4e3dd68d3eb445fcc3c5e42ecf09850c5a215d96bdeeded4598ee0cfc72"
 CODEC_SHA = "c3d68ab1112b276d2bb91ceab80ad757e29e5216860b111b9e23ed3574605be4"
 CODEC_URL = "https://raw.githubusercontent.com/alfizari/GTA-6-Save-decrypt/ea3b8f4b83cd50c49c253016258994c5e912d7a9/gta6_save_tool.py"
 STORY = 0xca39875f
@@ -81,6 +81,7 @@ CHEAT_CSV = """name,unlock_hash,tracker_hash,buttons
 Drunk,1dbf68a3,731194da,UP LEFT RIGHT UP UP LEFT RIGHT UP LEFT RIGHT
 Raise Heat Level,008ed056,eb403ceb,LEFT DOWN RIGHT DOWN UP DOWN UP
 Raise Wanted Level,b4d6e48e,6ea8045f,LEFT DOWN RIGHT DOWN UP RIGHT UP
+Super Jump,5469bc9c,0c7d4ae2,DOWN UP UP DOWN UP DOWN UP DOWN UP UP
 Unlimited Focus,c8ebd173,1c461386,DOWN UP UP DOWN UP DOWN UP DOWN UP RIGHT
 No Fall Damage,19129ec4,91a70a6b,DOWN UP UP UP UP UP UP UP DOWN
 Parachute,469e81ec,e29bc6d2,RIGHT UP LEFT UP RIGHT UP LEFT UP RIGHT
@@ -147,7 +148,7 @@ def read_map():
     rows = list(csv.DictReader(io.StringIO(data.decode("utf-8"))))
     unlocks = {int(row["unlock_hash"], 16) for row in rows}
     trackers = {int(row["tracker_hash"], 16) for row in rows}
-    require(len(unlocks) == len(trackers) == len(rows) == 61 and STORY not in unlocks, "Invalid cheat map.")
+    require(len(unlocks) == len(trackers) == len(rows) == 62 and STORY not in unlocks, "Invalid cheat map.")
     return unlocks, trackers
 
 
@@ -325,7 +326,7 @@ def patch_text(text, unlocks, trackers):
                         record[k] = value
 
     require(story_seen and challenge_sets == 1 and seen_unlocks == unlocks and seen_trackers == trackers,
-            f"Unsupported checkpoint layout. Found {len(seen_unlocks)}/61 unlocks and {len(seen_trackers)}/61 cheat challenges.")
+            f"Unsupported checkpoint layout. Found {len(seen_unlocks)}/62 unlocks and {len(seen_trackers)}/62 cheat challenges.")
     cursor = 0
     chunks = []
     for a, b, repl in sorted(edits):
@@ -1250,7 +1251,7 @@ PAGE_HTML = r"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name=
 <style>
 :root{color-scheme:dark;font:17px/1.5 Inter,Arial,sans-serif;background:#14161a;color:#f5f3ed}*{box-sizing:border-box}main{width:min(100% - 2rem,55rem);margin:7vh auto}h1{margin:0;font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.03;letter-spacing:-.055em}h2{font-size:1.4rem;letter-spacing:-.02em}h3{margin:.25rem 0;font-size:1rem}section{padding:1rem 0;border-top:1px solid #44494f}label{display:block;font-weight:650;margin:.65rem 0}button,input,select{min-height:2.8rem;border:1px solid #555f66;border-radius:8px;font:inherit}button{font-weight:650;padding:.5rem 1.1rem;cursor:pointer;background:#bae9bb;color:#14241b;border-color:transparent}input,select{background:#23272c;color:#fff;padding:.5rem .8rem}select{width:100%}button:disabled{opacity:.48;cursor:default}:focus-visible{outline:3px solid #f8e8b5;outline-offset:3px}.row{display:flex;gap:.65rem;flex-wrap:wrap;align-items:center}#ip{width:15rem;max-width:100%}#selection{border-left:3px solid #bae9bb;padding:.1rem 1rem;margin:1.1rem 0}small,.muted{color:#bdc6c8}#status{white-space:pre-wrap}#backup{overflow-wrap:anywhere}.quiet{background:#292e33;color:#eee}fieldset{margin:0;border:0;padding:0}footer{margin-top:1rem}[hidden]{display:none!important}
 </style>
-<main><h1>GTA VI Early Cheats</h1><p>Unlock all 61 controller cheats on a single story save.</p><p class="muted">Python edition · PS5 · PPSA38500 · 01.002.001 · App 1.0.1</p>
+<main><h1>GTA VI Early Cheats</h1><p>Unlock all 62 controller cheats on a single story save.</p><p class="muted">Python edition · PS5 · PPSA38500 · 01.002.001 · App 1.0.1</p>
 <section><p>Choose <strong>Send session helper</strong> after a reboot. It starts a stopped helper through elfldr and opens the profile picker. A running helper can also be used with <strong>Connect</strong>.</p>
 <form id="connection"><label for="ip">PS5 IP address</label><div class="row"><input id="ip" placeholder="192.168.1.100" required autocomplete="off" spellcheck="false"><button id="connect">Connect</button><button type="button" class="quiet" id="send">Send session helper</button></div></form>
 <details><summary>Session setup</summary><p>Start elfldr and FTP on the PS5. Send checks the Minion installation over FTP (2121), then loads a verified helper through elfldr (9021). For an installed Minion, Send verifies the stored helper’s release and launcher files. If the version is unknown or conflicts with the last startup, use your own helper. A new installation gets a no-tile preference. A full reboot ends the helper session.</p></details></section>
@@ -1372,7 +1373,7 @@ class Desktop:
                 original=next(s for u in self.profiles if u["id"]==payload["user"] for s in u["slots"] if s["id"]==payload["slot"])
                 result=self.console.apply(payload["user"],payload["slot"],appdata()/"Backups",codec,
                         lambda msg:self.state("busy",msg),expected=(original["name"],original["mtime"]))
-                self.state("done","All 61 cheats were already unlocked." if result["already"] else "All 61 cheat unlocks verified.",result=result)
+                self.state("done","All 62 cheats were already unlocked." if result["already"] else "All 62 cheat unlocks verified.",result=result)
         except Exception as exc:
             self.state("error",str(exc))
 
@@ -1480,7 +1481,7 @@ def main():
             fmt=f.read(4)
         codec=args.codec or (get_codec() if fmt==b"ASAV" else None)
         output,stats=write_copy(args.file,args.output_dir,codec)
-        print("Verified all 61 cheats. Patched copy:",output)
+        print("Verified all 62 cheats. Patched copy:",output)
         return
     if on_android() and not termux_ready() and sys.stdin.isatty():
         if input("Live PS5 access needs Termux's glibc libraries. Set them up now? [y/N] ").strip().lower() in ("y","yes"):

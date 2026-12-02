@@ -151,7 +151,7 @@ class Desktop:
                 original=next(s for u in self.profiles if u["id"]==payload["user"] for s in u["slots"] if s["id"]==payload["slot"])
                 result=self.console.apply(payload["user"],payload["slot"],appdata()/"Backups",codec,
                         lambda msg:self.state("busy",msg),expected=(original["name"],original["mtime"]))
-                self.state("done","All 61 cheats were already unlocked." if result["already"] else "All 61 cheat unlocks verified.",result=result)
+                self.state("done","All 62 cheats were already unlocked." if result["already"] else "All 62 cheat unlocks verified.",result=result)
         except Exception as exc:
             self.state("error",str(exc))
 

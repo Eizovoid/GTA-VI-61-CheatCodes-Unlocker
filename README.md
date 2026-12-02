@@ -1,10 +1,10 @@
-# GTA VI 61 CheatCodes Unlocker
+# GTA VI 62 CheatCodes Unlocker
 
-Unlock all **61 built-in controller cheats** on your own GTA VI story save for PS5. The app backs up the slot you choose before applying the unlock.
+Unlock all **62 built-in controller cheats** on your own GTA VI story save for PS5. The app backs up the slot you choose before applying the unlock.
 
-**Run the unlocker once per story save.** All 61 cheat codes stay unlocked in that save. The next time you play, even after a PS5 reboot, just launch GTA VI and load that save. You can leave the unlocker closed.
+**Run the unlocker once per story save.** All 62 cheat codes stay unlocked in that save. The next time you play, even after a PS5 reboot, just launch GTA VI and load that save. You can leave the unlocker closed.
 
-**[Download GTA6 PS5 cheat codes sheet (PDF)](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/releases/download/v1.0.1/GTA-VI-61-Cheat-Codes.pdf)** · [View all 61 cheats and PS5 button combinations](#ps5-cheat-codes)
+**[Download GTA6 PS5 cheat codes sheet (PDF)](https://github.com/Eizovoid/GTA-VI-61-CheatCodes-Unlocker/releases/download/v1.0.1/GTA-VI-61-Cheat-Codes.pdf)** · [View all 62 cheats and PS5 button combinations](#ps5-cheat-codes)
 
 ## Download
 
@@ -40,6 +40,7 @@ In gameplay, press **D-pad Up** to open the phone. Hold **L1 + R1** together whi
 | Drunk | Makes both your character and your partner drunk. | `↑ ← → ↑ ↑ ← → ↑ ← →` |
 | Raise Heat Level | Increases heat across the map. | `← ↓ → ↓ ↑ ↓ ↑` |
 | Raise Wanted Level | Increases your wanted level across the map. | `← ↓ → ↓ ↑ → ↑` |
+| Super Jump | Increases your jump height by 10x and prevents fall damage. | `↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ ↑` |
 | Unlimited Focus | Keeps your focus meter from running out. | `↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ →` |
 | No Fall Damage | Prevents damage from falls. | `↓ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↓` |
 | Parachute | Gives you a parachute. | `→ ↑ ← ↑ → ↑ ← ↑ →` |

@@ -13,7 +13,7 @@ import tempfile
 
 APP = "GTA VI Early Cheats"
 HERE = Path(__file__).resolve().parent
-MAP_SHA = "6ec511ca397df9deabe21bf8a43e3b63fca061601310d8fb01e213b9051fbeee"
+MAP_SHA = "0c4cc4e3dd68d3eb445fcc3c5e42ecf09850c5a215d96bdeeded4598ee0cfc72"
 CODEC_SHA = "c3d68ab1112b276d2bb91ceab80ad757e29e5216860b111b9e23ed3574605be4"
 CODEC_URL = "https://raw.githubusercontent.com/alfizari/GTA-6-Save-decrypt/ea3b8f4b83cd50c49c253016258994c5e912d7a9/gta6_save_tool.py"
 STORY = 0xca39875f
@@ -50,7 +50,7 @@ def read_map():
     rows = list(csv.DictReader(io.StringIO(data.decode("utf-8"))))
     unlocks = {int(row["unlock_hash"], 16) for row in rows}
     trackers = {int(row["tracker_hash"], 16) for row in rows}
-    require(len(unlocks) == len(trackers) == len(rows) == 61 and STORY not in unlocks, "Invalid cheat map.")
+    require(len(unlocks) == len(trackers) == len(rows) == 62 and STORY not in unlocks, "Invalid cheat map.")
     return unlocks, trackers
 
 
@@ -228,7 +228,7 @@ def patch_text(text, unlocks, trackers):
                         record[k] = value
 
     require(story_seen and challenge_sets == 1 and seen_unlocks == unlocks and seen_trackers == trackers,
-            f"Unsupported checkpoint layout. Found {len(seen_unlocks)}/61 unlocks and {len(seen_trackers)}/61 cheat challenges.")
+            f"Unsupported checkpoint layout. Found {len(seen_unlocks)}/62 unlocks and {len(seen_trackers)}/62 cheat challenges.")
     cursor = 0
     chunks = []
     for a, b, repl in sorted(edits):
@@ -408,14 +408,14 @@ def gui():
                 codec = filedialog.askopenfilename(title="Select the optional ASAV codec", filetypes=[("Python source", "*.py")])
                 if not codec:
                     return 0
-        if not messagebox.askokcancel(APP, "Make a new copy with all 61 story cheats unlocked? This also sets the story-complete unlock marker and can expose other post-story menus."):
+        if not messagebox.askokcancel(APP, "Make a new copy with all 62 story cheats unlocked? This also sets the story-complete unlock marker and can expose other post-story menus."):
             return 0
         d = filedialog.askdirectory(title="Choose where to save the new copy", initialdir=str(Path(filename).parent))
         if not d:
             return 0
         try:
             path, _ = write_copy(filename, d, codec)
-            messagebox.showinfo(APP, "Verified all 61 entries. Your patched copy is here:\n\n"+str(path))
+            messagebox.showinfo(APP, "Verified all 62 entries. Your patched copy is here:\n\n"+str(path))
         except Exception as exc:
             messagebox.showerror(APP, str(exc))
             return 1
@@ -425,7 +425,7 @@ def gui():
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Unlock the 61 built-in GTA VI story cheats in a separate copy of your exported save.")
+    parser = argparse.ArgumentParser(description="Unlock the 62 built-in GTA VI story cheats in a separate copy of your exported save.")
     parser.add_argument("save", nargs="?", help="exported ASAV, decoded JSAV or story JSON")
     parser.add_argument("--output-dir", help="existing parent directory for the new copy")
     parser.add_argument("--codec", help="path to the verified optional gta6_save_tool.py (ASAV only)")
@@ -442,7 +442,7 @@ def main():
         if not args.save:
             return gui()
         path, (states, challenges) = write_copy(args.save, args.output_dir, args.codec)
-        print(f"Verified 61 cheats. Updated {states} unlock-state values (including the story marker) and {challenges} cheat challenges.")
+        print(f"Verified 62 cheats. Updated {states} unlock-state values (including the story marker) and {challenges} cheat challenges.")
         print(path)
         return 0
     except Exception as exc:
